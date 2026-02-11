@@ -1,0 +1,11 @@
+title: My Lil Blog
+description: A simple blog powered by Jekyll and GitHub Pages
+url: ""
+baseurl: ""
+
+markdown: kramdown
+permalink: /blog/:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
