@@ -13,9 +13,16 @@
     <nav>
       <a href="{{ '/' | relative_url }}" class="site-title">{{ site.title }}</a>
       <div class="nav-links">
-        <a href="{{ '/' | relative_url }}">Home</a>
-        <a href="{{ '/about' | relative_url }}">About</a>
+        <a href="{{ '/' | relative_url }}">Portfolio</a>
+        <a href="{{ '/gallery/landscapes/' | relative_url }}">Landscapes</a>
+        <a href="{{ '/gallery/portraits/' | relative_url }}">Portraits</a>
+        <a href="{{ '/gallery/street/' | relative_url }}">Street</a>
+        <a href="{{ '/about/' | relative_url }}">About</a>
+        <a href="{{ '/contact/' | relative_url }}">Contact</a>
       </div>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
     </nav>
   </header>
 
@@ -24,7 +31,13 @@
   </main>
 
   <footer>
-    <p>&copy; {{ site.time | date: '%Y' }} {{ site.title }}. Powered by <a href="https://jekyllrb.com">Jekyll</a> &amp; <a href="https://pages.github.com">GitHub Pages</a>.</p>
+    <p>&copy; {{ site.time | date: '%Y' }} {{ site.title }}. All rights reserved.</p>
   </footer>
+
+  <script>
+    document.querySelector('.nav-toggle').addEventListener('click', function() {
+      document.querySelector('.nav-links').classList.toggle('open');
+    });
+  </script>
 </body>
 </html>

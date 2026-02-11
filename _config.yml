@@ -1,10 +1,22 @@
-title: My Lil Blog
-description: A simple blog powered by Jekyll and GitHub Pages
+title: Jane Doe Photography
+description: A photography portfolio showcasing landscapes, portraits, and street photography
 url: ""
 baseurl: ""
 
 markdown: kramdown
 permalink: /blog/:year/:month/:day/:title/
+
+collections:
+  galleries:
+    output: true
+    permalink: /gallery/:path/
+
+defaults:
+  - scope:
+      path: ""
+      type: "galleries"
+    values:
+      layout: "gallery"
 
 plugins:
   - jekyll-feed
